@@ -1,0 +1,13 @@
+build/
+*.o
+*.out
+
+/race-results.csv
+/race-events.csv
+/race-turns.csv
+
+core
+core.*
+
+!evidence/logs/**/*.csv
+
